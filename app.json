@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "ReactNativeUI",
+    "name": "SI-PEMIKET",
     "slug": "ReactNativeUI",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./src/asset/icons/logo.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./src/asset/icons/logo.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -17,13 +17,24 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./src/asset/icons/logo.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./src/asset/icons/logo.png"
+    },
+    "extra": {
+      "firebase": {
+        "apiKey": "AIzaSyAkHedLF3Vz99HEB7d7WrJ-jHH2a-mPSP0",
+        "authDomain": "reactnativepbp.firebaseapp.com",
+        "projectId": "reactnativepbp",
+        "storageBucket": "reactnativepbp.firebasestorage.app",
+        "messagingSenderId": "914599876096",
+        "appId": "1:914599876096:web:be70b91623c6dc984f2ae5",
+        "measurementId": "G-HC6602SNJS"
+      }
     }
   }
 }
